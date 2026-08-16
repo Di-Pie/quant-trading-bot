@@ -1,28 +1,28 @@
 # Quant Trading Bot
 
-一个用于学习、研究和搭建量化交易系统的项目。
+A project for learning, researching, and building a quantitative trading system.
 
-项目计划通过量化脚本分析资产与交易策略，观察关键市场指标，研究走势预测，并探索杠杆、做多和做空等交易机制。重点是建立一套可测试、可复现、可持续改进的系统，不保证盈利。
+The project will use quantitative scripts to analyze assets and trading strategies, monitor key market indicators, investigate price forecasting, and explore leveraged long and short trading. The goal is to build a testable, reproducible, and continuously improving system—not to guarantee profits.
 
 ## Planned Features
 
-- 市场数据采集与清洗
-- 技术指标和资产分析
-- 策略开发与回测
-- 风险与仓位管理
-- 走势预测实验
-- 模拟交易与交易执行
-- 杠杆、做多和做空策略研究
-- 绩效监控与可视化
+- Market data collection and cleaning
+- Technical indicators and asset analysis
+- Strategy development and backtesting
+- Risk and position management
+- Price forecasting experiments
+- Paper trading and trade execution
+- Leveraged long and short strategy research
+- Performance monitoring and visualization
 
 ## Status
 
-项目处于早期搭建阶段。
+This project is in its early development stage.
 
 ## Disclaimer
 
-本项目仅用于教育和研究，不构成投资建议。交易（尤其是杠杆和做空交易）可能导致重大损失，请自行评估风险。
+This project is for educational and research purposes only and does not constitute financial or investment advice. Trading—especially leveraged and short trading—can result in substantial losses. Assess all risks independently.
 
 ## License
 
-尚未指定。
+Not yet specified.
